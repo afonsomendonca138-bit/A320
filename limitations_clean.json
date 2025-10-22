@@ -1,0 +1,1344 @@
+[
+  {
+    "question": "What is the maximum crosswind component for takeoff on a dry runway?",
+    "options": [
+      "38 knots",
+      "33 knots",
+      "15 knots",
+      "45 knots"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum operating altitude of the A320?",
+    "options": [
+      "39,100 feet",
+      "41,000 feet",
+      "29,000 feet",
+      "35,000 feet"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum flap speed for Flaps 1?",
+    "options": [
+      "230 KIAS",
+      "215 KIAS",
+      "200 KIAS",
+      "250 KIAS"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum landing weight of a typical A320?",
+    "options": [
+      "Approximately 66 tonnes",
+      "90 tonnes",
+      "50 tonnes",
+      "77 tonnes"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum demonstrated crosswind component for landing?",
+    "options": [
+      "40 knots",
+      "20 knots",
+      "25 knots",
+      "15 knots"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum wind speed for passenger door operation?",
+    "options": [
+      "65 knots",
+      "45 knots",
+      "80 knots",
+      "90 knots"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum tire speed?",
+    "options": [
+      "195 knots ground speed",
+      "165 knots ground speed",
+      "205 knots ground speed",
+      "155 knots ground speed"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum speed with the landing gear extended?",
+    "options": [
+      "280 KIAS",
+      "250 KIAS",
+      "300 KIAS",
+      "260 KIAS"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "At what minimum altitude may the autopilot be engaged after takeoff?",
+    "options": [
+      "100 ft AGL",
+      "400 ft AGL",
+      "500 ft AGL",
+      "1,000 ft AGL"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum autopilot use height for a non-precision approach?",
+    "options": [
+      "MDA/MDH",
+      "500 ft AGL",
+      "400 ft AGL",
+      "Decision altitude minus 50 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum cabin differential pressure?",
+    "options": [
+      "8.6 psi",
+      "9.0 psi",
+      "7.0 psi",
+      "6.5 psi"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum fuel imbalance between wing tanks in flight?",
+    "options": [
+      "1,500 kg",
+      "500 kg",
+      "2,000 kg",
+      "3,000 kg"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum speed for windshield wiper operation?",
+    "options": [
+      "230 KIAS",
+      "210 KIAS",
+      "250 KIAS",
+      "280 KIAS"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum load factor with flaps extended?",
+    "options": [
+      "0 g to +2.0 g",
+      "-1 g to +2.5 g",
+      "0 g to +3.0 g",
+      "-0.5 g to +1.5 g"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum load factor in clean configuration?",
+    "options": [
+      "-1.0 g to +2.5 g",
+      "0 g to +3.0 g",
+      "-2 g to +2 g",
+      "-0.5 g to +1.5 g"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the recommended minimum runway width for A320 operations?",
+    "options": [
+      "45 meters",
+      "30 meters",
+      "50 meters",
+      "60 meters"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for flap operation?",
+    "options": [
+      "20,000 ft",
+      "15,000 ft",
+      "25,000 ft",
+      "10,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum speed for operating the speed brakes?",
+    "options": [
+      "No specific speed limit, but not below VLS + 10",
+      "250 KIAS",
+      "VLE",
+      "300 KIAS"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum oxygen pressure for crew dispatch?",
+    "options": [
+      "Refer to the oxygen pressure-temperature chart",
+      "1,500 psi regardless of temperature",
+      "100 psi",
+      "500 psi"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum takeoff weight for the A320-200?",
+    "options": [
+      "Approximately 73.5 tonnes",
+      "85 tonnes",
+      "65 tonnes",
+      "90 tonnes"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum landing gear extension altitude?",
+    "options": [
+      "No limit; it can be extended at any certified altitude",
+      "10,000 ft",
+      "15,000 ft",
+      "25,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum speed for flap setting 2?",
+    "options": [
+      "200 KIAS",
+      "185 KIAS",
+      "215 KIAS",
+      "195 KIAS"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum taxi weight?",
+    "options": [
+      "Approximately 74 tonnes",
+      "80 tonnes",
+      "69 tonnes",
+      "85 tonnes"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the time limitation on operating in icing conditions with wing anti-ice on the ground?",
+    "options": [
+      "It should not be used unless for testing",
+      "Unlimited",
+      "Only during taxi",
+      "Only during takeoff roll"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for APU bleed and electrical supply?",
+    "options": [
+      "15,000 ft",
+      "20,000 ft",
+      "10,000 ft",
+      "25,000 ft"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for APU start using battery only?",
+    "options": [
+      "25,000 ft",
+      "20,000 ft",
+      "30,000 ft",
+      "No limit"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum speed for landing gear retraction?",
+    "options": [
+      "220 KIAS",
+      "200 KIAS",
+      "230 KIAS",
+      "250 KIAS"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum speed for landing gear extension?",
+    "options": [
+      "250 KIAS",
+      "260 KIAS",
+      "230 KIAS",
+      "240 KIAS"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the crosswind limitation for autopilot coupled CAT II approaches?",
+    "options": [
+      "15 knots",
+      "20 knots",
+      "10 knots",
+      "25 knots"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum airport elevation for using the A320 autoland?",
+    "options": [
+      "9,200 ft",
+      "5,500 ft",
+      "4,000 ft",
+      "7,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude difference between the captain and FO's altimeters for RVSM operations?",
+    "options": [
+      "20 ft",
+      "50 ft",
+      "75 ft",
+      "100 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude difference between the ground and standby altimeters?",
+    "options": [
+      "60 ft",
+      "75 ft",
+      "40 ft",
+      "80 ft"
+    ],
+    "answer": 2,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum oil quantity for dispatch per engine?",
+    "options": [
+      "11 quarts + estimated consumption",
+      "5 quarts",
+      "2 quarts",
+      "15 quarts"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum lateral fuel imbalance for takeoff?",
+    "options": [
+      "500 kg",
+      "800 kg",
+      "1,000 kg",
+      "200 kg"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum cabin altitude with the pressurization system in auto?",
+    "options": [
+      "8,000 ft",
+      "10,000 ft",
+      "6,500 ft",
+      "9,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum brake temperature for takeoff?",
+    "options": [
+      "Less than 300°C and brake fans off",
+      "No limitation",
+      "50°C",
+      "Below melting point"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum wind component for passenger door operation?",
+    "options": [
+      "65 knots",
+      "50 knots",
+      "45 knots",
+      "35 knots"
+    ],
+    "answer": 2,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum crosswind component for engine start on the ground?",
+    "options": [
+      "No specific limit",
+      "10 knots",
+      "20 knots",
+      "30 knots"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum slope for takeoff and landing?",
+    "options": [
+      "+/- 2%",
+      "+/- 1.5%",
+      "+/- 3%",
+      "+/- 0.5%"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum demonstrated tailwind for takeoff and landing?",
+    "options": [
+      "15 knots",
+      "10 knots",
+      "20 knots",
+      "5 knots"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for using the packs and wing anti-ice simultaneously with one bleed source?",
+    "options": [
+      "15,000 ft",
+      "20,000 ft",
+      "25,000 ft",
+      "10,000 ft"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for flap retraction?",
+    "options": [
+      "No limitation",
+      "10,000 ft",
+      "20,000 ft",
+      "8,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for emergency gear extension?",
+    "options": [
+      "25,000 ft",
+      "20,000 ft",
+      "30,000 ft",
+      "15,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude difference allowed between the two FMGS during alignment?",
+    "options": [
+      "Any difference less than 5 nm",
+      "1 nm",
+      "0.1 nm",
+      "2 nm"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum runway width for a 180° turn?",
+    "options": [
+      "23 m",
+      "15 m",
+      "30 m",
+      "18 m"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for flap extension?",
+    "options": [
+      "20,000 ft",
+      "25,000 ft",
+      "22,000 ft",
+      "18,000 ft"
+    ],
+    "answer": 2,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum takeoff and landing altitude at an airport for the A320?",
+    "options": [
+      "9,200 ft",
+      "8,500 ft",
+      "10,000 ft",
+      "7,500 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum oil temperature for starting the engine?",
+    "options": [
+      "-10°C",
+      "-40°C",
+      "0°C",
+      "5°C"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for APU bleed air supply?",
+    "options": [
+      "15,000 ft",
+      "20,000 ft",
+      "10,000 ft",
+      "25,000 ft"
+    ],
+    "answer": 3,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for APU electrical power only?",
+    "options": [
+      "39,000 ft",
+      "35,000 ft",
+      "20,000 ft",
+      "30,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude to use the AP/FD in OPEN DES mode?",
+    "options": [
+      "No restriction",
+      "20,000 ft",
+      "10,000 ft",
+      "5,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for flaps extended?",
+    "options": [
+      "20,000 ft",
+      "25,000 ft",
+      "15,000 ft",
+      "No limit"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for landing gear operation?",
+    "options": [
+      "No limit",
+      "25,000 ft",
+      "30,000 ft",
+      "20,000 ft"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for using the ram air inlet?",
+    "options": [
+      "10,000 ft",
+      "15,000 ft",
+      "3,000 ft",
+      "8,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum allowed headwind for CAT II/III autoland?",
+    "options": [
+      "25 knots",
+      "20 knots",
+      "15 knots",
+      "10 knots"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum runway visual range for CAT III autoland?",
+    "options": [
+      "75 m",
+      "200 m",
+      "125 m",
+      "300 m"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum crosswind component for a standing start with FLEX takeoff thrust?",
+    "options": [
+      "20 knots",
+      "25 knots",
+      "15 knots",
+      "10 knots"
+    ],
+    "answer": 2,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for single pack operation?",
+    "options": [
+      "22,500 ft",
+      "15,000 ft",
+      "30,000 ft",
+      "20,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum crosswind component for autoland with CAT III dual approach?",
+    "options": [
+      "20 knots",
+      "15 knots",
+      "10 knots",
+      "25 knots"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum tailwind component for autoland?",
+    "options": [
+      "10 knots",
+      "5 knots",
+      "15 knots",
+      "8 knots"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum weight difference allowed between main landing gear brakes for dispatch?",
+    "options": [
+      "No difference is specified; refer to maintenance manual",
+      "100 kg",
+      "500 kg",
+      "1,000 kg"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for APU bleed use in single pack operation?",
+    "options": [
+      "15,000 ft",
+      "20,000 ft",
+      "17,000 ft",
+      "25,000 ft"
+    ],
+    "answer": 2,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum brake fan operation time after landing?",
+    "options": [
+      "No limitation; as required",
+      "10 minutes",
+      "5 minutes",
+      "2 minutes"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum time for flight with slats and flaps extended?",
+    "options": [
+      "No specific time limit, but fuel consumption increases",
+      "10 minutes",
+      "20 minutes",
+      "30 minutes"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum operating Mach number (Mmo) for the A320?",
+    "options": [
+      "0.82",
+      "0.86",
+      "0.78",
+      "0.80"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum operating airspeed (Vmo) of the A320?",
+    "options": [
+      "350 KIAS",
+      "330 KIAS",
+      "340 KIAS",
+      "360 KIAS"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for APU starter motor duty cycle?",
+    "options": [
+      "30,000 ft",
+      "35,000 ft",
+      "25,000 ft",
+      "28,000 ft"
+    ],
+    "answer": 2,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum engine EGT for takeoff and go-around?",
+    "options": [
+      "950°C for 5 minutes (10 minutes with engine failure)",
+      "870°C",
+      "1,000°C",
+      "900°C"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum oil temperature for continuous operation?",
+    "options": [
+      "140°C",
+      "120°C",
+      "110°C",
+      "150°C"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum starting EGT for engine start?",
+    "options": [
+      "725°C",
+      "800°C",
+      "650°C",
+      "900°C"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum oil pressure for takeoff?",
+    "options": [
+      "60 psi",
+      "20 psi",
+      "50 psi",
+      "40 psi"
+    ],
+    "answer": 2,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum speed at which the APU can supply bleed air?",
+    "options": [
+      "20,000 ft",
+      "15,000 ft",
+      "25,000 ft",
+      "10,000 ft"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum wind speed for automatic cargo door operation?",
+    "options": [
+      "40 knots",
+      "65 knots",
+      "60 knots",
+      "30 knots"
+    ],
+    "answer": 3,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for autopilot operation during a straight-in non-ILS approach?",
+    "options": [
+      "Approach minima",
+      "400 ft AGL",
+      "100 ft AGL",
+      "60 ft AGL"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum permitted fuel temperature?",
+    "options": [
+      "54°C",
+      "60°C",
+      "45°C",
+      "50°C"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum fuel temperature in flight?",
+    "options": [
+      "Fuel freezing point plus 3°C",
+      "0°C",
+      "-40°C",
+      "10°C"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum flight time with landing gear down?",
+    "options": [
+      "No specific limit, but fuel consumption increases",
+      "10 minutes",
+      "20 minutes",
+      "30 minutes"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum thrust reverser operating speed?",
+    "options": [
+      "Not above 70 KIAS",
+      "Not above 80 KIAS",
+      "Not above 90 KIAS",
+      "No limit"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum continuous engine thrust?",
+    "options": [
+      "Limited by EGT and N1 as per performance data",
+      "No limit",
+      "75% N1",
+      "85% N1"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum crosswind component for starting the engines?",
+    "options": [
+      "No specific limitation",
+      "15 knots",
+      "20 knots",
+      "25 knots"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum brake release temperature for takeoff?",
+    "options": [
+      "300°C",
+      "350°C",
+      "200°C",
+      "250°C"
+    ],
+    "answer": 3,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude to use AP/FD in OPEN CLB?",
+    "options": [
+      "No limitation",
+      "10,000 ft",
+      "FL200",
+      "FL100"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum vertical speed for landing with autopilot?",
+    "options": [
+      "800 ft/min",
+      "500 ft/min",
+      "1,000 ft/min",
+      "No limit"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum pavement width for 180° turn on a narrow-body?",
+    "options": [
+      "18 m",
+      "25 m",
+      "30 m",
+      "15 m"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum differential pressure relief valve setting?",
+    "options": [
+      "8.4 to 8.6 psi",
+      "9.0 psi",
+      "7.0 psi",
+      "6.5 psi"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum continuous altitude use of the APU generator?",
+    "options": [
+      "39,000 ft",
+      "30,000 ft",
+      "20,000 ft",
+      "35,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum time for an engine to be at takeoff thrust?",
+    "options": [
+      "5 minutes (10 minutes if one engine is inoperative)",
+      "10 minutes always",
+      "20 minutes",
+      "15 minutes"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for wiper operation?",
+    "options": [
+      "Not recommended above 230 KIAS",
+      "No altitude limit",
+      "10,000 ft",
+      "20,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for using AP in FINAL APP mode?",
+    "options": [
+      "Approach minima",
+      "500 ft AGL",
+      "MDA/MDH",
+      "100 ft AGL"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum allowed bank angle with autopilot engaged?",
+    "options": [
+      "25°",
+      "30°",
+      "20°",
+      "35°"
+    ],
+    "answer": 2,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum runway length required for an A320 takeoff at maximum weight?",
+    "options": [
+      "Depends on performance calculations, generally around 1,800 meters",
+      "3,000 meters",
+      "1,500 meters",
+      "No limit"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum altitude at which autopilot may remain engaged during ILS CAT I approach?",
+    "options": [
+      "160 ft AGL",
+      "200 ft AGL",
+      "250 ft AGL",
+      "300 ft AGL"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude difference between the two PFD barometric settings for RVSM?",
+    "options": [
+      "20 ft",
+      "50 ft",
+      "100 ft",
+      "200 ft"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum shock absorber pressure for dispatch?",
+    "options": [
+      "Refer to the maintenance manual based on temperature",
+      "Always 100 psi",
+      "50 psi",
+      "70 psi"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum crosswind component when using FLEX takeoff on a contaminated runway?",
+    "options": [
+      "25 knots",
+      "20 knots",
+      "15 knots",
+      "10 knots"
+    ],
+    "answer": 3,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum speed for free fall landing gear extension?",
+    "options": [
+      "250 KIAS",
+      "200 KIAS",
+      "220 KIAS",
+      "230 KIAS"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum oil quantity for a cold engine prior to start?",
+    "options": [
+      "11 quarts + consumption estimate",
+      "5 quarts",
+      "2 quarts",
+      "15 quarts"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for slats extension?",
+    "options": [
+      "No limitation",
+      "25,000 ft",
+      "15,000 ft",
+      "20,000 ft"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for APU generator use alone?",
+    "options": [
+      "39,000 ft",
+      "30,000 ft",
+      "20,000 ft",
+      "35,000 ft"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum speed for use of brake fans?",
+    "options": [
+      "No limitation",
+      "50 KIAS",
+      "100 KIAS",
+      "75 KIAS"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum allowed EGT for ground idle?",
+    "options": [
+      "No specific limit; must remain within normal range",
+      "900°C",
+      "800°C",
+      "700°C"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum VLE speed for the landing gear?",
+    "options": [
+      "250 KIAS",
+      "240 KIAS",
+      "260 KIAS",
+      "265 KIAS"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum taxi speed for a sharp turn (> 70°)?",
+    "options": [
+      "10 knots",
+      "15 knots",
+      "8 knots",
+      "20 knots"
+    ],
+    "answer": 2,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for the yaw damper to remain engaged?",
+    "options": [
+      "No limitation",
+      "20,000 ft",
+      "25,000 ft",
+      "30,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum bank angle with flaps fully extended?",
+    "options": [
+      "20°",
+      "25°",
+      "30°",
+      "35°"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum brake pressure for parking brake application?",
+    "options": [
+      "1,000 psi",
+      "500 psi",
+      "1,500 psi",
+      "2,000 psi"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum speed for cockpit window operation?",
+    "options": [
+      "200 KIAS",
+      "220 KIAS",
+      "250 KIAS",
+      "180 KIAS"
+    ],
+    "answer": 3,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum weight allowed for cargo door loading?",
+    "options": [
+      "As specified on each door depending on aircraft variant",
+      "1,000 kg",
+      "500 kg",
+      "2,000 kg"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum bank angle at which the autopilot may be engaged in track mode?",
+    "options": [
+      "25°",
+      "30°",
+      "20°",
+      "35°"
+    ],
+    "answer": 2,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum N1 limit for ground operations with tailwind",
+    "options": [
+      "75% N1",
+      "85% N1",
+      "60% N1",
+      "90% N1"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum crosswind component for engine start when crossbleed start is used?",
+    "options": [
+      "No limit",
+      "20 knots",
+      "25 knots",
+      "30 knots"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum ambient temperature for engine start without external air?",
+    "options": [
+      "-40°C",
+      "-20°C",
+      "0°C",
+      "+10°C"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum nose wheel steering angle available?",
+    "options": [
+      "75° to either side",
+      "90°",
+      "60°",
+      "45°"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum autopilot disconnect height during a circling approach?",
+    "options": [
+      "MDA - 100 ft",
+      "200 ft AGL",
+      "MDA",
+      "MDA - 50 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for bleed and electrical supply from the APU?",
+    "options": [
+      "20,000 ft",
+      "15,000 ft",
+      "25,000 ft",
+      "13,000 ft"
+    ],
+    "answer": 3,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum differential pressure at which the safety valve will open?",
+    "options": [
+      "8.6 psi",
+      "8.3 psi",
+      "9.0 psi",
+      "7.0 psi"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum rated thrust of the CFM56-5B4 engine on the A320?",
+    "options": [
+      "27,000 lbf",
+      "20,000 lbf",
+      "25,000 lbf",
+      "30,000 lbf"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude to use the avionics ventilation system in closed circuit?",
+    "options": [
+      "FL200",
+      "FL100",
+      "FL150",
+      "FL350"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the minimum runway visual range (RVR) for takeoff in CAT II/III conditions?",
+    "options": [
+      "125 m",
+      "200 m",
+      "300 m",
+      "75 m"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum speed for operating the slide raft when armed?",
+    "options": [
+      "Open only on the ground when the aircraft is stopped",
+      "180 KIAS",
+      "210 KIAS",
+      "No limitation"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum altitude for window heat operation?",
+    "options": [
+      "No limitation",
+      "30,000 ft",
+      "25,000 ft",
+      "20,000 ft"
+    ],
+    "answer": 0,
+    "category": "Limitações"
+  },
+  {
+    "question": "What is the maximum vertical speed for autopilot use during departure?",
+    "options": [
+      "2,000 ft/min",
+      "1,000 ft/min",
+      "No limit",
+      "1,500 ft/min"
+    ],
+    "answer": 1,
+    "category": "Limitações"
+  }
+]

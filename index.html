@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no">
+<title>A320 Quiz • Hybrid Clean (EN • compact)</title>
+<link id="fav" rel="icon" type="image/png" href="logo.png">
+<meta name="theme-color" content="#000000">
+<style>
+  :root{
+    --mcdu-bg:#000; --mcdu-panel:#050505; --mcdu-brd:#1a1a1a;
+    --mcdu-green:#00ff66; --mcdu-green-soft:#00cc55; --mcdu-cyan:#00e5ff; --mcdu-amber:#ff9a00; --mcdu-white:#d0f0ff;
+    --muted:#9fb0c3;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{height:100%; -webkit-text-size-adjust:100%; text-size-adjust:100%}
+  body{
+    height:100%; margin:0; color:var(--mcdu-white);
+    font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    line-height:1.25;
+    background:
+      radial-gradient(900px 500px at 80% -10%, rgba(0,229,255,.08), transparent 60%),
+      radial-gradient(800px 480px at -10% 100%, rgba(0,255,102,.07), transparent 60%),
+      linear-gradient(180deg, #030303, #080808 55%, #0c0c0c);
+    font-size:14px;
+    -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  }
+  .has-hero {
+    background-image:
+      linear-gradient(180deg, rgba(0,0,0,.84), rgba(0,0,0,.92)),
+      var(--bg-url, url('cockpit.jpg'));
+    background-size:cover;
+    background-position:center 30%;
+    background-attachment: fixed;
+  }
+  .home-btn{
+    position:fixed; right:10px; top:10px; z-index:10000;
+    display:none; align-items:center; gap:10px;
+    padding:8px 14px; border-radius:999px;
+    background:#0e0e0e; border:1px solid #2a2000; color:var(--mcdu-amber);
+    font-weight:900; font-size:13px; letter-spacing:.08em; text-decoration:none;
+    box-shadow:0 0 0 1px rgba(255,191,0,.12) inset;
+  }
+  .show-home .home-btn{display:inline-flex}
+  .home-btn:active{ color:#ffd966; transform:translateY(1px) }
+
+  .diag-wrap{position:sticky; top:0; z-index:9999; overflow:hidden; max-height:44px; transition:max-height .5s ease;}
+  .diag-wrap.hide{max-height:0;}
+  .diag{display:flex;align-items:center;gap:8px; padding:6px 10px;line-height:1;
+        background:linear-gradient(90deg,#0a1c10,#0e2a18); color:#d8ffe2;
+        border-bottom:1px solid rgba(20,180,90,.5);
+        transition: opacity .5s ease, transform .5s ease; opacity:1; transform:translateY(0)}
+  .diag.fade{opacity:0; transform:translateY(-8px);}
+  .diag.bad{color:#ffe0e0;background:linear-gradient(90deg,#1a0c0c,#2a0e0e);border-bottom-color:rgba(220,60,60,.5)}
+  .diag .pill{margin-left:auto;display:flex;gap:6px}
+  .icon-btn{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:28px; height:28px; border-radius:999px;
+    background:#111; border:1px solid #1a1a1a;
+    color:#fff; opacity:.8; cursor:pointer; font-size:16px; line-height:1; user-select:none;
+    transition:opacity .12s ease, transform .06s ease;
+  }
+  .icon-btn:active{opacity:1; transform:translateY(1px)}
+
+  .container{max-width:980px;margin:0 auto;padding:10px}
+  .panel{background:var(--mcdu-panel);border:1px solid var(--mcdu-brd);border-radius:12px;padding:8px;box-shadow:inset 0 0 0 1px #0f0f0f}
+  .panel h2{font-size:12px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.12em}
+  .h2-green{background:linear-gradient(90deg,var(--mcdu-green-soft),var(--mcdu-green-soft));
+            -webkit-background-clip:text; background-clip:text; color:transparent}
+  .h2-cyan{background:linear-gradient(90deg,var(--mcdu-cyan),var(--mcdu-cyan));
+           -webkit-background-clip:text; background-clip:text; color:transparent}
+
+  label{display:block;font-size:12px;color:var(--mcdu-green-soft);margin:6px 0 3px}
+  input[type="number"], select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #111;background:#0b0b0b;color:#fff;outline:none;font-size:14px}
+  input[type="checkbox"]{ width:14px;height:14px; accent-color: var(--mcdu-green-soft); vertical-align:middle; margin:0 }
+  .btn{border:1px solid #1a1a1a;border-radius:8px;padding:7px 10px;font-weight:800;background:#111;color:#00cc55;cursor:pointer;font-size:12px}
+  .btn.alt{color:#00e5ff} .btn:active{transform:translateY(1px)} .btn-row{display:flex;flex-wrap:wrap;gap:6px}
+  .page{display:none} .page.active{display:block;animation:fade .18s ease-out}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)} to{opacity:1;transform:none}}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px} @media(max-width:860px){.grid{grid-template-columns:1fr}}
+  .footer{margin-top:6px;color:var(--muted);font-size:12px;text-align:center}
+
+  /* Compact KPI tiles + thinner progress bar */
+  .page-quiz .panel + .panel{ margin-top:12px }
+  .kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px} @media(max-width:860px){.kpi-grid{grid-template-columns:repeat(2,1fr)}}
+  .kpi-tile{background:#090909;border:1px solid #141414;border-radius:8px;padding:4px;text-align:center}
+  .kpi-title{color:#00e5ff;font-size:10px;letter-spacing:.04em}
+  .kpi-val{color:#00cc55;font-size:13px;font-weight:900}
+  #qText{ font-size:15px; margin:10px 4px 12px 4px; line-height:1.35; }
+  .progress{height:6px;border-radius:999px;background:#101010;border:1px solid #1a1a1a;overflow:hidden}
+  .bar{height:100%;width:0;background:linear-gradient(90deg,#00ffaa,#00e5ff)}
+
+  .options{display:flex;flex-direction:column;gap:10px}
+  .mcdu-opt{display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:8px;border:1px solid #1a1a1a;background:#0a0a0a;color:#fff;transition:border-color .12s ease, box-shadow .12s ease;}
+  .mcdu-opt:active{ box-shadow:0 0 0 2px rgba(0,229,255,.15) inset; }
+  .dot{width:16px;height:16px;border:2px solid #3a3a3a;border-radius:50%;position:relative;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;}
+  .selected .dot::after{content:"";width:8px;height:8px;border-radius:50%;background:#00e5ff;display:block}
+  .mcdu-opt .t{line-height:1.3; flex:1}
+
+  #toast{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%) scale(.96);background:#0b0b0b;border:1px solid #1a1a1a;border-radius:10px;padding:12px 16px;
+         font-weight:900;letter-spacing:.5px;opacity:0;pointer-events:none;transition:opacity .12s ease, transform .12s ease; z-index:99999}
+  #toast.show{opacity:1;transform:translate(-50%,-50%) scale(1)} #toast.ok{color:#00cc55} #toast.err{color:#ffbf00}
+
+  .sum-item{border:1px solid #1a1a1a;border-radius:8px;padding:8px;margin-bottom:6px;background:#0a0a0a}
+  .sum-q{color:#00cc55;font-weight:900}
+  .sum-cat{color:#00e5ff;font-size:12px;margin-bottom:4px}
+  .sum-opt{display:flex;align-items:center;gap:8px;margin-top:4px}
+  .chk{width:14px;height:14px;border-radius:3px;border:2px solid #3a3a3a;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+  .is-correct .chk{border-color:#00cc55}
+  .is-selected .chk{background:#003a40;border-color:#00e5ff}
+  .is-correct.is-selected .chk{background:#003a40}
+  .tag{display:inline-block;padding:2px 6px;border-radius:6px;border:1px solid #1a1a1a;font-size:11px;color:#06121a;background:linear-gradient(90deg,#00cc55,#00e5ff);margin-left:6px}
+  .tag.bad{background:linear-gradient(90deg,#ffbf00,#ff8a00);color:#1a0c00}
+
+  .hero{
+    position:relative; overflow:hidden; border-radius:14px; border:1px solid #141414; margin-bottom:10px;
+    background-image:
+      linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,.85)),
+      var(--bg-url, url('cockpit.jpg'));
+    background-size:cover; background-position:center 35%;
+    height:140px;
+  }
+  .hero .overlay{
+    position:absolute; inset:0; display:flex; align-items:center; gap:10px; padding:10px;
+  }
+  .hero .overlay img{ width:44px; height:44px; border-radius:10px; box-shadow:0 0 18px rgba(255,0,0,.45) }
+  .hero .title{ font-size:18px; color:#d0f0ff; font-weight:900; text-shadow:0 2px 20px rgba(0,0,0,.8) }
+  .hero .subtitle{ font-size:12px; color:#b0ffc9 }
+</style>
+</head>
+<body class="">
+  <a id="homeBtn" class="home-btn" href="#" onclick="show('config');return false;"><span>INIT</span></a>
+
+  <div id="diagWrap" class="diag-wrap">
+    <div id="diag" class="diag">
+      <span id="dIcon">🧪</span> <b style="font-size:12px">Diagnostics:</b>
+      <span id="dMsg" style="font-size:12px">Booting…</span>
+      <div class="pill">
+        <button id="diagTest" class="icon-btn" title="Self‑test" aria-label="Self-test">🔁</button>
+        <button id="diagCopy" class="icon-btn" title="Copy log" aria-label="Copy log">📋</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast">CORRECT</div>
+
+  <div class="container">
+
+    <!-- CONFIG -->
+    <section id="page-config" class="page active">
+      <div class="hero">
+        <div class="overlay">
+          <img id="heroLogo" src="logo.png" alt="Logo">
+          <div>
+            <div class="title">Train smarter. Fly sharper.</div>
+            <div class="subtitle">A320‑214 CFM • Limitations + Systems • Exam mode ready</div>
+          </div>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="panel">
+          <h2 class="h2-green">SESSION</h2>
+          <label>Questions</label>
+          <input type="number" id="cfgNum" value="30" min="1" step="1">
+          <label style="color:#00e5ff">Category</label>
+          <select id="cfgCat"><option value="">All</option></select>
+          <div class="btn-row" style="margin-top:6px">
+            <button id="btnStart" class="btn">START ▶</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h2 class="h2-green">EXAM MODE</h2>
+          <label class="kpi-title">Countdown + pass mark</label>
+          <div class="btn-row" style="align-items:center">
+            <label class="btn alt" style="display:flex;align-items:center;gap:8px"><input id="cfgExam" type="checkbox"> Enable</label>
+          </div>
+          <label>Duration (min)</label><input type="number" id="cfgMin" value="45" min="1">
+          <label style="color:#00e5ff">Pass mark (%)</label><input type="number" id="cfgPass" value="75" min="0" max="100">
+        </div>
+        <div class="panel">
+          <h2 class="h2-cyan">QUESTION BANK</h2>
+          <div class="footer" id="bankInfo">Bank: loading…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="page-quiz" class="page page-quiz">
+      <div class="panel">
+        <div class="kpi-grid">
+          <div class="kpi-tile"><div class="kpi-title">PROGRESS</div><div id="kpiProg" class="kpi-val">0/0</div></div>
+          <div class="kpi-tile"><div class="kpi-title">SCORE</div><div id="kpiScore" class="kpi-val">0</div></div>
+          <div class="kpi-tile"><div class="kpi-title">TIME</div><div id="kpiTime" class="kpi-val">00:00</div></div>
+          <div class="kpi-tile"><div class="kpi-title">MODE</div><div id="kpiMode" class="kpi-val">PRACTICE</div></div>
+        </div>
+      </div>
+      <div class="panel"><div class="progress"><div class="bar" id="bar"></div></div></div>
+      <div class="panel">
+        <div id="qMeta" class="kpi-title">—</div>
+        <div id="qText" class="kpi-val">GO TO CONFIG AND PRESS &lt;START&gt;</div>
+        <div id="options" class="options"></div>
+        <div class="btn-row" style="margin-top:8px">
+          <button id="btnBackQ" class="btn">◀ BACK</button>
+          <button id="btnNextQ" class="btn">NEXT ▶</button>
+          <button id="btnEnd" class="btn alt">END</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUMMARY -->
+    <section id="page-summary" class="page">
+      <div class="panel">
+        <h2 class="h2-cyan">SESSION SUMMARY</h2>
+        <div id="sumHead" class="footer">—</div>
+      </div>
+      <div id="sumList" class="panel" style="margin-top:8px"></div>
+      <div class="panel">
+        <div class="btn-row">
+          <button id="btnRetake" class="btn alt">RETAKE (same pool)</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+<script>
+function $(s){ return document.querySelector(s); }
+function onTap(el, fn){ if(!el) return; el.addEventListener('click', fn); el.addEventListener('touchend', function(e){ e.preventDefault(); fn(e); }, {passive:false}); }
+function closestEl(el, sel){ while(el && el !== document){ if(el.matches && el.matches(sel)) return el; el = el.parentNode; } return null; }
+function uid(){ return (crypto.randomUUID?crypto.randomUUID(): Date.now()+'_'+Math.random().toString(16).slice(2)); }
+function fmt(s){ var m=Math.floor(s/60), r=s%60; return String(m).padStart(2,'0')+':'+String(r).padStart(2,'0'); }
+
+var currentPage='config';
+var log=[]; var diagTimer=null;
+function setDiagVisible(v){ var w=$('#diagWrap'); if(v){ w.classList.remove('hide'); $('#diag').classList.remove('fade'); } else { w.classList.add('hide'); }}
+function diagShow(){ if(currentPage!=='config') return; setDiagVisible(true); }
+function diagAutoHide(){ clearTimeout(diagTimer); diagTimer=setTimeout(function(){ $('#diag').classList.add('fade'); setDiagVisible(false); }, 3000); }
+function diagSet(ok,msg){
+  $('#dMsg').textContent=msg;
+  var d=$('#diag'); d.classList.toggle('bad',!ok); $('#dIcon').textContent=ok?'🧪':'🚨';
+  log.push((ok?'OK':'ERR')+' '+new Date().toISOString()+': '+msg);
+  if(currentPage==='config'){ diagShow(); if(ok){ diagAutoHide(); } }
+}
+function toast(text, ok){ var t=$('#toast'); t.textContent=text; t.className=''; t.classList.add('show'); t.classList.add(ok?'ok':'err'); setTimeout(function(){ t.className=''; }, 900); }
+window.addEventListener('error', function(e){ diagSet(false, 'JS error: '+(e.message||'unknown')); });
+
+/* Keys */
+var KEY_STATE='a320stateEN_index_clean';
+
+/* Normalization — strip cosmetic variants so duplicates like "[v3]" collapse */
+function normalizeKey(q) {
+  var s = (q||'').toLowerCase();
+  s = s.replace(/select\\s+the\\s+correct\\s+statement:\\s*/i,'')
+       .replace(/which\\s+value\\s+is\\s+correct\\s+for:\\s*/i,'')
+       .replace(/select\\s+the\\s+correct\\s+limitation:\\s*/i,'')
+       .replace(/\\(memory\\s*check\\)/gi,'')
+       .replace(/\\(check[^)]*\\)/gi,'')
+       .replace(/\\s*\\[v\\d+\\]\\s*$/i,'')
+       .replace(/\\s+/g,' ')
+       .trim();
+  return s;
+}
+
+/* History helpers (by normalized key) */
+function getState(){ try{ return JSON.parse(localStorage.getItem(KEY_STATE)||'{"history":[]}'); }catch(_){
+  return {"history":[]}; } }
+function setState(st){ try{ localStorage.setItem(KEY_STATE, JSON.stringify(st)); }catch(_e){ /* ignore quota */ } }
+function touchHistory(key, correct){ var st=getState(); st.history.push({key:key, correct:!!correct, ts:Date.now()}); setState(st); }
+
+/* Build categories */
+function buildCategorySelect(cats){
+  var sel=$('#cfgCat'); if(!sel) return;
+  var cur=sel.value||''; var html='<option value=\"\">All</option>';
+  cats.sort().forEach(function(c){ html+='<option>'+c+'</option>'; });
+  sel.innerHTML=html; sel.value=cur;
+}
+
+/* Dedupe and recency */
+function dedupeByQ(list){ var seen={}; var out=[]; for(var i=0;i<list.length;i++){ var k=normalizeKey(list[i].question); if(!seen[k]){ seen[k]=1; out.push(list[i]); } } return out; }
+function sortByRecency(pool){ var st=getState(); var last={}; for(var i=st.history.length-1;i>=0;i--){ var h=st.history[i]; if(h && h.key && last[h.key]===undefined) last[h.key]=h.ts; }
+  for(var j=0;j<pool.length;j++) pool[j]._rand = Math.random();
+  pool.sort(function(a,b){ var ka=normalizeKey(a.question), kb=normalizeKey(b.question);
+    var sa = last[ka]||0, sb= last[kb]||0;
+    var fa = sa?1:0, fb = sb?1:0; // unseen (0) before seen (1)
+    if(fa!==fb) return fa-fb;
+    if(sa!==sb) return sa - sb; // among seen: older first, most recent last
+    return a._rand - b._rand; // slight randomization
+  });
+  return pool;
+}
+
+var BANK=[], CFG={exam:false,minutes:45,pass:75};
+var SESSION=null,timer=null,seconds=0;
+
+function refreshFilters(){
+  $('#bankInfo').textContent='Bank: '+(BANK?BANK.length:0)+' questions.';
+  var cats = Array.from(new Set(BANK.map(function(q){return q.category||'General';}))).filter(Boolean);
+  buildCategorySelect(cats);
+  return true;
+}
+function uniqueByQuestion(arr){ return dedupeByQ(arr); }
+function recomputeScore(){ if(!SESSION) return 0; var s=0; for(var i=0;i<SESSION.list.length;i++){ var q=SESSION.list[i]; if(q.userIndex===q.correctIndex && q.userIndex!==null){ s++; } } SESSION.score=s; $('#kpiScore').textContent=s; return s; }
+
+function startSession(){
+  if(!BANK || !BANK.length){ diagSet(false,'Cannot start — question bank not loaded'); return; }
+  var cat=$('#cfgCat').value;
+  var pool=BANK.slice();
+  if(cat) pool=pool.filter(function(q){ return q.category===cat; });
+  pool = uniqueByQuestion(pool);
+  pool = sortByRecency(pool);
+  var n=Math.max(1,parseInt($('#cfgNum').value||'30',10));
+  if(n>pool.length){ n=pool.length; $('#cfgNum').value=n; diagSet(true,'Capped to '+n+' (no repeats).'); }
+  if(!pool.length){ diagSet(false,'No questions for selected filters.'); return; }
+  for(var i=pool.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=pool[i]; pool[i]=pool[j]; pool[j]=t; }
+  var list = pool.slice(0,n).map(function(q){ return Object.assign({}, q, {userIndex:null}); });
+  SESSION={idx:0,list:list,score:0,done:false,reviewPool:list.slice()};
+  seconds=0; if(timer) clearInterval(timer);
+  var disp = CFG.exam ? Math.max(0, CFG.minutes*60 - seconds) : seconds;
+  $('#kpiTime').textContent = fmt(disp);
+  timer=setInterval(function(){
+    seconds++;
+    var display = CFG.exam ? Math.max(0, CFG.minutes*60 - seconds) : seconds;
+    $('#kpiTime').textContent = fmt(display);
+    if(CFG.exam && display<=0){ endSession(); }
+  },1000);
+  $('#kpiMode').textContent=CFG.exam?'EXAM':'PRACTICE';
+  $('#btnEnd').disabled=false; $('#btnNextQ').disabled=false; $('#btnBackQ').disabled=true;
+  renderCurrent();
+  show('quiz');
+  diagSet(true,'Session started with '+SESSION.list.length+' unique questions.');
+}
+function endSession(){
+  if(timer) clearInterval(timer);
+  recomputeScore();
+  var total=SESSION&&SESSION.list?SESSION.list.length:0, score=SESSION?SESSION.score:0, pct=total?Math.round((score/total)*100):0;
+  var head='RESULT: '+score+'/'+total+' ('+pct+'%)' + (CFG.exam? (pct>=CFG.pass?'  PASS (≥ '+CFG.pass+'%)':'  FAIL (< '+CFG.pass+'%)') : '');
+  $('#sumHead').textContent=head+'  •  Tap any item to review in quiz.';
+  buildSummary();
+  show('summary'); diagSet(true,'Session finished.');
+  SESSION.done=true;
+}
+function renderCurrent(){
+  if(!SESSION) return;
+  var total=SESSION.list.length; $('#kpiProg').textContent=SESSION.idx+'/'+total; $('#kpiScore').textContent=SESSION.score; $('#bar').style.width=((SESSION.idx/total)*100)+'%';
+  var q=SESSION.list[SESSION.idx]; if(!q){ endSession(); return; }
+  $('#qMeta').textContent=q.category||'—'; $('#qText').textContent=q.question;
+  var opts=$('#options'); opts.innerHTML='';
+  for(var i=0;i<q.options.length;i++){
+    var lab=document.createElement('div'); lab.className='mcdu-opt'+(q.userIndex===i?' selected':'' ); lab.setAttribute('data-index',i);
+    lab.innerHTML='<span class="dot"></span><span class="t">'+q.options[i]+'</span>';
+    opts.appendChild(lab);
+  }
+  $('#btnBackQ').disabled = SESSION.idx<=0;
+  $('#btnNextQ').disabled = SESSION.idx>=total-1;
+}
+function goto(delta){
+  if(!SESSION) return;
+  var ni=SESSION.idx+delta; if(ni<0||ni>=SESSION.list.length) return;
+  SESSION.idx=ni; renderCurrent();
+}
+document.addEventListener('click', function(e){
+  var lab=closestEl(e.target,'.mcdu-opt'); if(!lab || !SESSION) return;
+  var i=parseInt(lab.getAttribute('data-index'),10);
+  var q=SESSION.list[SESSION.idx];
+  q.userIndex=i;
+  var correct=(i===q.correctIndex);
+  var sib=lab.parentNode.children; for(var s=0;s<sib.length;s++){ sib[s].classList.remove('selected'); }
+  lab.classList.add('selected');
+  var st=JSON.parse(localStorage.getItem(KEY_STATE)||'{"history":[]}'); st.history.push({key:normalizeKey(q.question),correct:correct,ts:Date.now()}); localStorage.setItem(KEY_STATE, JSON.stringify(st));
+  recomputeScore();
+  toast(correct?'CORRECT':'WRONG', correct);
+  setTimeout(function(){
+    if(!SESSION) return;
+    if(SESSION.idx<SESSION.list.length-1){ SESSION.idx++; renderCurrent(); window.scrollTo({top:0,behavior:'smooth'}); }
+    else { endSession(); }
+  },900);
+});
+
+function buildSummary(){
+  var host=$('#sumList'); host.innerHTML='';
+  for(var i=0;i<SESSION.list.length;i++){
+    var q=SESSION.list[i], sel=q.userIndex, cor=q.correctIndex;
+    var div=document.createElement('div'); div.className='sum-item'; div.setAttribute('data-go',i);
+    div.innerHTML='<div class="sum-cat">'+(q.category||'—')+'</div>' +
+                  '<div class="sum-q">'+q.question +
+                  (sel===cor? ' <span class="tag">CORRECT</span>':' <span class="tag bad">WRONG</span>')+
+                  '</div>';
+    for(var j=0;j<q.options.length;j++){
+      var row=document.createElement('div'); row.className='sum-opt'+(j===cor?' is-correct':'')+(j===sel?' is-selected':'');
+      row.innerHTML='<span class="chk">'+(j===cor?'✓':'')+'</span><span>'+q.options[j]+'</span>';
+      div.appendChild(row);
+    }
+    host.appendChild(div);
+  }
+}
+document.addEventListener('click', function(e){
+  var go=closestEl(e.target,'.sum-item'); if(go && SESSION){
+    var idx=parseInt(go.getAttribute('data-go'),10);
+    SESSION.idx=idx; renderCurrent(); show('quiz');
+  }
+});
+
+/* Loaders — CLEAN names */
+function loadJSON(name){
+  return fetch(name, {cache:'no-store'}).then(function(r){
+    if(!r.ok) throw new Error(name+' not found');
+    return r.json();
+  });
+}
+function normalizeLimitations(rows){
+  var out=[];
+  for(var i=0;i<rows.length;i++){
+    var x=rows[i]; if(!x) continue;
+    if(typeof x.q==='string' && Array.isArray(x.opts) && typeof x.a==='number'){
+      out.push({ id:uid(), type:'mcq', question:x.q, options:x.opts.slice(0,4), correctIndex:x.a|0, category:'Limitations', userIndex:null });
+    }
+  }
+  return out;
+}
+function normalizeGeneral(rows){
+  var out=[];
+  for(var i=0;i<rows.length;i++){
+    var x=rows[i]; if(!x) continue;
+    if(typeof x.q==='string' && Array.isArray(x.opts) && typeof x.a==='number'){
+      var cat = (x.cat && typeof x.cat==='string') ? x.cat : 'General';
+      out.push({ id:uid(), type:'mcq', question:x.q, options:x.opts.slice(0,4), correctIndex:x.a|0, category:cat, userIndex:null });
+    }
+  }
+  return out;
+}
+
+/* ========= Boot ========= */
+(function boot(){
+  try{
+    // Background preload
+    (function initImages(){
+      var bg = new Image();
+      bg.onload = function(){ document.body.style.setProperty('--bg-url', "url('cockpit.jpg')"); };
+      bg.onerror = function(){ document.body.style.removeProperty('--bg-url'); };
+      bg.src = 'cockpit.jpg';
+    })();
+
+    
+/* ========= Boot (SAFE+FLEX Loader using your original UI) ========= */
+(function(){
+  // helpers
+  if(typeof uid!=='function'){ window.uid=function(){ return 'Q'+Math.random().toString(36).slice(2); }; }
+  function normalizeBank(data){
+    let arr=[];
+    if(!data) return [];
+    if(Array.isArray(data.questions)) arr = data.questions;
+    else if(Array.isArray(data)) arr = data;
+    else return [];
+    const out=[];
+    for (var i=0;i<arr.length;i++){
+      var x = arr[i]; if(!x) continue;
+      if (typeof x.q==='string' && Array.isArray(x.o) && (typeof x.a==='number')){
+        out.push({id:x.id||uid(), type:'mcq', question:x.q, options:x.o, correctIndex:(x.a|0), category:x.cat||x.category||'—'});
+      } else if (typeof x.question==='string' && Array.isArray(x.options) && (typeof x.correctIndex==='number')){
+        out.push({id:x.id||uid(), type:'mcq', question:x.question, options:x.options, correctIndex:(x.correctIndex|0), category:x.category||'—'});
+      }
+    }
+    return out;
+  }
+  function load(name){
+    return fetch(name, {cache:'no-store'})
+      .then(function(r){ if(!r.ok) throw new Error(name+' '+r.status); return r.json(); })
+      .then(function(d){ var arr=normalizeBank(d); diagSet(arr.length>0, 'Loaded '+name+': '+arr.length); return arr; })
+      .catch(function(e){ diagSet(false, 'Skipped '+name+' ('+e.message+')'); return []; });
+  }
+  // Only load the two drop-in banks (keeps UI, avoids hangs)
+  var tasks = [
+    load('general_final.json'),     // Systems (1000)
+    load('limitations_clean.json')  // Limitations (500)
+  ];
+  Promise.all(tasks).then(function(parts){
+    var all=[]; for (var i=0;i<parts.length;i++){ all = all.concat(parts[i]); }
+    if(!all.length){
+      diagSet(false,'FATAL: No questions found. Ensure general_final.json and limitations_clean.json are next to index.html');
+      var btn=document.getElementById('btnStart'); if(btn) btn.disabled=true;
+      return;
+    }
+    // Use your original utilities
+    BANK = dedupeByQ(all);
+    refreshFilters();
+    diagSet(true,'Total loaded: '+BANK.length+' questions');
+    var btn=document.getElementById('btnStart'); if(btn) btn.disabled=false;
+  });
+})();
+
+    // show diag briefly on config
+    setDiagVisible(true); diagAutoHide();
+  }catch(err){
+    diagSet(false,'Boot error: '+err.message);
+  }
+  // Bindings
+  onTap(document.getElementById('btnStart'), function(){ startSession(); });
+  onTap(document.getElementById('btnBackQ'), function(){ goto(-1); });
+  onTap(document.getElementById('btnNextQ'), function(){ goto(1); });
+  onTap(document.getElementById('btnEnd'), function(){ endSession(); });
+
+  // Exam cfg (session memory only)
+  document.getElementById('cfgExam').addEventListener('change', function(e){ CFG.exam=e.target.checked; document.getElementById('kpiMode').textContent=CFG.exam?'EXAM':'PRACTICE'; });
+  document.getElementById('cfgMin').addEventListener('input', function(e){ CFG.minutes=Math.max(1,parseInt(e.target.value||'45',10)); });
+  document.getElementById('cfgPass').addEventListener('input', function(e){ CFG.pass=Math.min(100,Math.max(0,parseInt(e.target.value||'75',10))); });
+  updateHomeVisibility('config');
+})();
+
+function updateHomeVisibility(name){
+  if(name==='config'){ document.body.classList.remove('show-home'); }
+  else { document.body.classList.add('show-home'); }
+}
+function toggleHeroBg(name){
+  if(name==='quiz' || name==='summary'){ document.body.classList.add('has-hero'); }
+  else { document.body.classList.remove('has-hero'); }
+}
+function show(name){
+  ['config','quiz','summary'].forEach(function(p){ $('#page-'+p).classList.remove('active'); });
+  $('#page-'+name).classList.add('active'); window.scrollTo({top:0,behavior:'smooth'});
+  toggleHeroBg(name); updateHomeVisibility(name);
+  currentPage=name;
+  if(name==='config'){ setDiagVisible(true); diagAutoHide(); } else { setDiagVisible(false); }
+}
+
+onTap(document.getElementById('diagTest'), function(){
+  try{
+    document.querySelector('#cfgCat').value=''; // All by default
+    document.querySelector('#cfgNum').value=6; startSession();
+    setTimeout(function(){
+      var ops=document.querySelectorAll('.mcdu-opt'); if(ops[0]) ops[0].click();
+      setTimeout(function(){
+        var ops2=document.querySelectorAll('.mcdu-opt'); if(ops2[1]) ops2[1].click();
+        setTimeout(function(){ document.getElementById('btnEnd').click(); },900);
+      },900);
+    },120);
+  }catch(e){ diagSet(false,'Self‑test error: '+e.message); }
+});
+onTap(document.getElementById('diagCopy'), function(){ try{ navigator.clipboard.writeText(log.join('\n')); diagSet(true,'Log copied.'); }catch(e){ diagSet(false,'Clipboard error: '+e.message); } });
+</script>
+</body>
+</html>

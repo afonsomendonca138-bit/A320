@@ -1,0 +1,2202 @@
+[
+  {
+    "question": "What type of generator is used on each A320 engine?",
+    "options": [
+      "Integrated Drive Generator (IDG)",
+      "Brushless DC generator",
+      "Permanent magnet generator",
+      "Alternator"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many AC generator channels does the A320 electrical system have?",
+    "options": [
+      "Two channels for each engine and one for the APU",
+      "Four channels per engine",
+      "One combined channel per engine",
+      "Three channels dedicated to the APU"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which component provides emergency electrical power if both main generators fail?",
+    "options": [
+      "Emergency generator driven by the blue hydraulic system",
+      "A battery-powered inverter",
+      "The APU generator",
+      "Cross-bleed coupling from the hydraulic system"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the purpose of the TRU (Transformer Rectifier Unit) on the A320?",
+    "options": [
+      "Convert AC to DC power",
+      "Convert DC to AC power",
+      "Increase voltage for engine start",
+      "Reduce hydraulic pressure"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the primary source of AC power during normal flight?",
+    "options": [
+      "Engine-driven integrated drive generators",
+      "APU generator",
+      "External power unit",
+      "Emergency generator"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many batteries does the A320 electrical system use for backup power?",
+    "options": [
+      "Two identical batteries",
+      "One main and one auxiliary battery",
+      "Three batteries",
+      "Four small batteries"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which component automatically connects external power to the aircraft bus when available?",
+    "options": [
+      "External power contactor",
+      "Transformer rectifier unit",
+      "AC bus tie relay",
+      "Battery contactor"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens if both IDGs are lost and the RAT deploys?",
+    "options": [
+      "The emergency generator supplies essential AC and DC power",
+      "The batteries alone supply all power",
+      "Hydraulic power is lost",
+      "There is no impact on electrical supply"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which buses remain powered in the event of total AC power loss?",
+    "options": [
+      "Essential AC and DC buses",
+      "All buses remain powered",
+      "Only the avionics bus",
+      "None"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "When is the APU generator allowed to power the aircraft simultaneously with external power?",
+    "options": [
+      "Never; they are mutually exclusive",
+      "Only during engine start",
+      "Always during ground operations",
+      "Only during pushback"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many hydraulic systems are on the A320?",
+    "options": [
+      "Three: green, blue, and yellow",
+      "Two: left and right",
+      "One combined system",
+      "Four independent systems"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which hydraulic system powers the normal brakes on the A320?",
+    "options": [
+      "Green system",
+      "Blue system",
+      "Yellow system",
+      "Combined green and yellow"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What powers the blue hydraulic system pump?",
+    "options": [
+      "An electric motor pump",
+      "Engine 1",
+      "Engine 2",
+      "A ram air turbine"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which system drives the PTU (Power Transfer Unit)?",
+    "options": [
+      "Green and yellow systems",
+      "Blue and green systems",
+      "Blue and yellow systems",
+      "All three systems"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What condition causes automatic PTU activation?",
+    "options": [
+      "A pressure differential between green and yellow systems",
+      "Loss of the blue system",
+      "Low fuel quantity",
+      "Fire in the cargo compartment"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which system provides hydraulic pressure for the cargo doors?",
+    "options": [
+      "Yellow hydraulic system",
+      "Green hydraulic system",
+      "Blue hydraulic system",
+      "A separate manual pump"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How is the emergency landing gear extension powered if normal systems fail?",
+    "options": [
+      "Gravity and aerodynamic forces",
+      "Blue hydraulic system",
+      "Manual crank with engine power",
+      "Compressed air bottle"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What does the PTU allow if one engine's hydraulic pump fails?",
+    "options": [
+      "Transfer of power between green and yellow systems",
+      "Power from blue to green",
+      "Manual reversion of flight controls",
+      "Fuel crossfeed"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which hydraulic system powers the steering mechanism on the A320?",
+    "options": [
+      "Yellow system",
+      "Green system",
+      "Blue system",
+      "All three systems together"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How is hydraulic fluid cooling achieved?",
+    "options": [
+      "Heat exchangers using fuel or air",
+      "Using engine oil heat exchangers",
+      "Radiator fans in each wing",
+      "Mixing with bleed air"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many fuel tanks does a standard A320 have?",
+    "options": [
+      "Three: two wing tanks and one center tank",
+      "Two wing tanks only",
+      "One fuselage tank and two wing tanks",
+      "Four tanks: two wing and two center"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which pumps feed the engines under normal conditions?",
+    "options": [
+      "Wing tank pumps",
+      "Center tank pumps",
+      "Collector sump pumps",
+      "Manual hand pumps"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What function does the center tank fuel have during takeoff?",
+    "options": [
+      "It is normally used first if pumps are on",
+      "It is only used after wing tanks are empty",
+      "It cannot be used during takeoff",
+      "It feeds the APU only"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How is fuel transferred between wing tanks to correct an imbalance?",
+    "options": [
+      "Gravity crossfeed via the crossfeed valve",
+      "Manual pumps moved by the crew",
+      "There is no transfer capability",
+      "Bleed air pressurization"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which component allows fuel to feed both engines from one side?",
+    "options": [
+      "Crossfeed valve",
+      "Fuel jettison valve",
+      "Fuel recirculation pump",
+      "Hydraulic PTU"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the purpose of the vent surge tank?",
+    "options": [
+      "It prevents overfilling and allows expansion",
+      "It stores fuel for emergency use",
+      "It cools the fuel via ram air",
+      "It filters contaminants"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How does the APU receive its fuel supply?",
+    "options": [
+      "From the left wing tank via a dedicated pump",
+      "From the right wing tank only",
+      "From a separate small tank in the tail",
+      "Via the center tank directly"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What triggers automatic operation of the jet pumps in the wing tanks?",
+    "options": [
+      "When main pumps pressure drops",
+      "When the airplane climbs above FL200",
+      "During descent only",
+      "By pilot selection"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What ensures that fuel remains in the collector cell during negative G?",
+    "options": [
+      "Flapper valves and scavenge pumps",
+      "Crossfeed valves",
+      "Electrical sump heaters",
+      "Backup batteries"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which system monitors fuel quantity and provides the flight crew with continuous fuel information?",
+    "options": [
+      "FQMS (Fuel Quantity Management System)",
+      "ECAM only",
+      "FTIS (Fuel Tank Inerting System)",
+      "GPS receiver"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the primary flight control law during normal operations?",
+    "options": [
+      "Normal law",
+      "Direct law",
+      "Alternate law",
+      "Mechanical reversion"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which surfaces provide roll control on the A320?",
+    "options": [
+      "Ailerons and spoilers",
+      "Elevators only",
+      "Rudder and elevators",
+      "Slats and flaps"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens if both FAC computers fail?",
+    "options": [
+      "Rudder deflection is limited and yaw damping lost",
+      "Elevator control is lost",
+      "Slats cannot deploy",
+      "The autopilot disconnects but rudder functions normally"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which control surfaces provide pitch control?",
+    "options": [
+      "Elevators and trimmable horizontal stabilizer",
+      "Ailerons",
+      "Rudder",
+      "Ground spoilers"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the ELAC computers?",
+    "options": [
+      "Control elevators, ailerons and stabilizer",
+      "Control rudder and spoilers",
+      "Manage landing gear extension",
+      "Provide autothrust commands"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "In direct law, what type of relationship exists between sidestick input and control surface deflection?",
+    "options": [
+      "A direct linear relationship",
+      "A G-load demand relationship",
+      "A pitch rate demand",
+      "No relationship; only autopilot controls"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is indicated to the pilot when the flight controls revert to alternate law?",
+    "options": [
+      "ECAM messages and the loss of certain protections",
+      "A loud aural warning only",
+      "An amber light on the overhead panel",
+      "Nothing; the pilot cannot tell"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What occurs when the aircraft reaches the alpha prot in normal law?",
+    "options": [
+      "The flight computers command nose-down to prevent stall",
+      "Spoilers automatically deploy",
+      "Thrust reduces to idle",
+      "Flaps retract"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many spoiler panels are on each wing of the A320?",
+    "options": [
+      "Five",
+      "Three",
+      "Seven",
+      "Four"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens if one elevator actuator fails?",
+    "options": [
+      "The other actuator can control the elevator normally",
+      "The elevator locks in neutral",
+      "Both elevators droop",
+      "Autopilot disconnects permanently"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which sources provide bleed air to the pneumatic system?",
+    "options": [
+      "Engines, APU, and external ground air",
+      "Batteries and hydraulics",
+      "Fuel tanks",
+      "Emergency generator"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What controls and monitors the pneumatic system?",
+    "options": [
+      "Bleed monitoring computers",
+      "Hydraulic management computers",
+      "ACARS",
+      "Flight warning computers"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which pack is normally powered by engine 1 bleed air?",
+    "options": [
+      "Pack 1",
+      "Pack 2",
+      "Both packs",
+      "Neither"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "When does the crossbleed valve open automatically?",
+    "options": [
+      "During engine start using the APU",
+      "During descent below 10,000 ft",
+      "When packs are off",
+      "After landing"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many cabin pressure controllers are on the A320?",
+    "options": [
+      "Two controllers providing redundancy",
+      "One controller only",
+      "Three controllers",
+      "Four controllers"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What are the modes of cabin pressurization control?",
+    "options": [
+      "Automatic and manual",
+      "Only automatic",
+      "Manual and emergency",
+      "Alternate and direct"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where is the outflow valve located?",
+    "options": [
+      "On the rear pressure bulkhead",
+      "On the forward pressure bulkhead",
+      "Under the cargo compartment",
+      "On the wing root fairing"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the safety valves in the pressurization system?",
+    "options": [
+      "Prevent excessive differential pressure",
+      "Provide additional cooling",
+      "Transfer hydraulic fluid",
+      "Mix bleed air"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens to the packs during engine start?",
+    "options": [
+      "They are automatically closed to provide more air to the starter",
+      "They continue running normally",
+      "They switch to low flow",
+      "They supply bleed air to the APU"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which component regulates the temperature of conditioned air delivered to the cabin?",
+    "options": [
+      "The pack controller modulating valves",
+      "Bleed monitoring computers",
+      "Hydraulic heat exchangers",
+      "Outflow valve"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many ADIRUs (Air Data Inertial Reference Units) does the A320 have?",
+    "options": [
+      "Three units",
+      "One unit",
+      "Two units",
+      "Four units"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What are the three modes of IRS alignment?",
+    "options": [
+      "NAV, ATT, and ALIGN",
+      "NORMAL, DIRECT, and BACKUP",
+      "AUTO, MANUAL, and ALTERNATE",
+      "GPS, VOR, and DME"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which radio aids does the FMS use for position updating?",
+    "options": [
+      "VOR/DME and GPS",
+      "ADF only",
+      "Radar altimeter",
+      "VHF communication"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is displayed on the ND when a VOR station is tuned?",
+    "options": [
+      "The bearing pointer and course deviation",
+      "A distance-only readout",
+      "Nothing changes on the ND",
+      "A map of nearby airports"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which component computes and displays flight progress information?",
+    "options": [
+      "Flight Management and Guidance System (FMGS)",
+      "Electrical generation system",
+      "Hydraulic monitoring system",
+      "Air conditioning pack"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How is the radio altimeter information presented to the pilot?",
+    "options": [
+      "On the primary flight display (PFD)",
+      "On the engine warning display",
+      "Only via audio callouts",
+      "It is not presented"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What does the DME measure?",
+    "options": [
+      "Slant range distance to a DME station",
+      "Bearing to a VOR",
+      "Rate of climb",
+      "Fuel flow"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which system provides winds aloft data to the FMS?",
+    "options": [
+      "The ACARS or uplink via datalink",
+      "The GPWS",
+      "The TCAS",
+      "The standby compass"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the TCAS?",
+    "options": [
+      "Traffic alert and collision avoidance",
+      "Terrain clearance alert",
+      "Weather radar",
+      "Autopilot control"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where can the status of the navigation radios be tuned manually?",
+    "options": [
+      "On the RMP (Radio Management Panel)",
+      "On the ACP (Audio Control Panel)",
+      "On the overhead hydraulic panel",
+      "On the ECAM"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many VHF communication radios are installed?",
+    "options": [
+      "Three VHF radios",
+      "Two VHF radios",
+      "One VHF radio",
+      "Four VHF radios"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What does the SELCAL system provide?",
+    "options": [
+      "Selective calling for crew alerting via HF/VHF",
+      "Cabin interphone operations",
+      "Datalink messaging",
+      "Weather radar display"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which panel is used to control the audio and communication systems?",
+    "options": [
+      "Audio Control Panel (ACP)",
+      "Electrical overhead panel",
+      "Flight control unit",
+      "Pedestal fuel control panel"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the CVR (Cockpit Voice Recorder)?",
+    "options": [
+      "Records cockpit audio and radio communications",
+      "Displays flight data to the pilot",
+      "Provides real-time weather updates",
+      "Computes weight and balance"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How is interphone communication with cabin crew initiated?",
+    "options": [
+      "Using the CALL button on the ACP",
+      "Using the fuel pump switch",
+      "Using the rudder trim dial",
+      "Via the FMS"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which frequency band is used for long-range communication on the A320?",
+    "options": [
+      "HF band",
+      "VHF band",
+      "UHF band",
+      "Satellite phone only"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the purpose of the ELT (Emergency Locator Transmitter)?",
+    "options": [
+      "Transmits the aircraft's position during an emergency",
+      "Provides additional fuel pump pressure",
+      "Measures temperature in the cargo hold",
+      "Controls cabin lighting"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How can the flight crew communicate with ATC via datalink?",
+    "options": [
+      "Using the CPDLC (Controller–Pilot Data Link Communications)",
+      "Via the GPWS",
+      "Through the TCAS display",
+      "By pressing the MECH CALL button"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where are the HF radios controlled?",
+    "options": [
+      "On the RMP or via the FMS",
+      "On the cabin management system",
+      "On the overhead hydraulic panel",
+      "On the GPWS panel"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What does the PA system allow the flight crew to do?",
+    "options": [
+      "Address passengers and cabin crew",
+      "Change cabin pressurization",
+      "Transfer fuel",
+      "Engage autopilot"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many autopilot channels does the A320 have?",
+    "options": [
+      "Two independent channels",
+      "One channel",
+      "Three channels",
+      "Four channels"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "When can both autopilots be engaged simultaneously?",
+    "options": [
+      "During CAT II/III approaches",
+      "During takeoff",
+      "In cruise only",
+      "Never"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the FCU (Flight Control Unit) used for?",
+    "options": [
+      "Selecting autoflight modes and targets",
+      "Controlling hydraulic pressure",
+      "Setting cabin temperature",
+      "Adjusting brake pressure"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which mode maintains a selected altitude?",
+    "options": [
+      "ALT mode",
+      "OP CLB",
+      "CLB THR",
+      "NAV"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What does LOC* indicate on the FMA?",
+    "options": [
+      "The aircraft is capturing the localizer in a soft mode",
+      "Autopilot is disengaged",
+      "The vertical profile is being captured",
+      "The aircraft is aligning with the VOR radial"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "When is the autothrust system armed?",
+    "options": [
+      "When the thrust levers are in the TOGA or FLEX position",
+      "Whenever the engines are running",
+      "Only in cruise",
+      "Never; it must be engaged manually"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which flight guidance mode follows the lateral flight plan?",
+    "options": [
+      "NAV mode",
+      "HDG mode",
+      "LOC mode",
+      "TRACK mode"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens if both flight directors are turned off?",
+    "options": [
+      "The autopilot cannot engage",
+      "The aircraft reverts to manual flight",
+      "The autothrust disengages",
+      "The flight plan is erased"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the minimum altitude for autopilot engagement after takeoff?",
+    "options": [
+      "100 feet AGL",
+      "400 feet AGL",
+      "1,000 feet AGL",
+      "No limitation"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which system provides glide slope and localizer information to the FMGS?",
+    "options": [
+      "ILS receivers",
+      "DME receivers",
+      "VOR receivers",
+      "GPS"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How is the landing gear retracted and extended?",
+    "options": [
+      "Hydraulically via the green system",
+      "Via electric motors",
+      "Pneumatically",
+      "Manually using a hand crank"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many landing gear legs does the A320 have?",
+    "options": [
+      "Three: one nose gear and two main gears",
+      "Two main gears only",
+      "Four main gears and one nose gear",
+      "One unified gear"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What brakes the aircraft automatically after touchdown on an autoland?",
+    "options": [
+      "Autobrake system",
+      "Speed brakes",
+      "Ground spoilers",
+      "Reverse thrust only"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which hydraulic system powers the alternate brakes?",
+    "options": [
+      "Yellow system",
+      "Green system",
+      "Blue system",
+      "Combination of blue and yellow"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens if hydraulic pressure to the normal brakes is lost?",
+    "options": [
+      "The brake system automatically switches to the alternate system",
+      "Braking capability is completely lost",
+      "The anti-skid is disabled",
+      "Only the parking brake works"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where is the landing gear control lever located?",
+    "options": [
+      "On the center pedestal near the thrust levers",
+      "On the overhead panel",
+      "On the side stick",
+      "Under the pilot seat"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which system powers the nose wheel steering?",
+    "options": [
+      "Yellow hydraulic system",
+      "Green hydraulic system",
+      "Blue hydraulic system",
+      "Electric actuators"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the brake fans?",
+    "options": [
+      "Cool the brakes after heavy use",
+      "Provide anti-skid control",
+      "Assist in emergency braking",
+      "They are decorative"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How is the landing gear held up in the retracted position?",
+    "options": [
+      "Up-locks",
+      "Hydraulic pressure alone",
+      "Mechanical pins",
+      "Gravity"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which component indicates landing gear position to the crew?",
+    "options": [
+      "ECAM and LDG GEAR panel",
+      "Only on the overhead panel",
+      "On the standby compass",
+      "There is no indication"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where are fire detection loops installed on the A320?",
+    "options": [
+      "Engines, APU, and cargo compartments",
+      "Only in the engines",
+      "Only in the cabin",
+      "Everywhere"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many fire extinguisher bottles are in each engine nacelle?",
+    "options": [
+      "Two bottles",
+      "One bottle",
+      "Three bottles",
+      "Four bottles"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens when the ENG FIRE pushbutton is pressed?",
+    "options": [
+      "The fuel and hydraulic valves close and the extinguisher squibs arm",
+      "The engine ignites",
+      "The fire detection loops reset",
+      "Bleed air to the pack increases"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which fire protection systems are provided for the APU?",
+    "options": [
+      "One detection loop and one extinguishing bottle",
+      "Two loops and two bottles",
+      "None; APU has no fire protection",
+      "Three loops"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many fire extinguisher bottles protect each cargo compartment?",
+    "options": [
+      "One bottle per compartment",
+      "Two bottles per compartment",
+      "Three bottles total",
+      "None"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What type of fire detection is used in the lavatories?",
+    "options": [
+      "Smoke detectors",
+      "Heat sensors",
+      "Flame detectors",
+      "CO2 detectors"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How is the engine fire extinguishing system powered if both AC buses are lost?",
+    "options": [
+      "Battery power via the hot bus",
+      "It cannot be powered",
+      "Manual pumping",
+      "Bleed air pressure"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the significance of a single loop fault on an engine?",
+    "options": [
+      "The system remains operational because it has dual loops",
+      "Fire extinguishing is inoperative",
+      "The engine must be shut down",
+      "There is no effect"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which procedure is followed when a cargo smoke warning is received?",
+    "options": [
+      "Discharge the appropriate bottle and land as soon as possible",
+      "Continue flight; no action required",
+      "Open the cargo door in flight",
+      "Turn off the packs"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens to the avionics ventilation when smoke is detected?",
+    "options": [
+      "It switches to smoke configuration",
+      "The packs shut down",
+      "Hydraulic pumps stop",
+      "Fuel is transferred"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What surfaces are protected by the anti-ice system?",
+    "options": [
+      "Wing leading edges and engine intakes",
+      "Horizontal stabilizer only",
+      "Control surfaces",
+      "Landing gear"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which engine stages provide pneumatic supply for the wing anti-ice?",
+    "options": [
+      "Engine bleed air from the engine compressors",
+      "Engine oil pressure",
+      "Fuel tank pressurization",
+      "APU bleed air only"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "When is the windshield anti-ice system automatically activated?",
+    "options": [
+      "When one probe heat switch is on",
+      "During engine start",
+      "At high altitude only",
+      "When the flaps are extended"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the source of rain protection on the windshield?",
+    "options": [
+      "Windshield wipers and rain repellent",
+      "Hydraulic wipers",
+      "Bleed air jets",
+      "Electrostatic fields"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which probes are heated automatically after engine start?",
+    "options": [
+      "Pitot probes and static ports",
+      "Fuel temperature probes",
+      "Hydraulic pressure transducers",
+      "TAT probes only"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the TAT probe heating?",
+    "options": [
+      "Prevents ice accumulation on the temperature sensor",
+      "Warms the cabin air",
+      "Cools the avionics",
+      "Controls fuel temperature"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How is the ice detection indication presented to the flight crew?",
+    "options": [
+      "Visual and ECAM messages when appropriate",
+      "Only aural alerts",
+      "There is no indication",
+      "On a separate anti-ice panel"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which system prevents ice formation on the engine fan blades?",
+    "options": [
+      "Engine anti-ice system",
+      "Wing anti-ice",
+      "Bleed air crossfeed",
+      "Nacelle strakes"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "When should wing anti-ice be turned on?",
+    "options": [
+      "In icing conditions with ice accumulation on the aircraft",
+      "Whenever outside air temperature is below 10°C",
+      "Only during descent",
+      "Only when requested by ATC"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What effect does using wing anti-ice have on engine performance?",
+    "options": [
+      "Increases engine exhaust gas temperature and fuel flow",
+      "No effect",
+      "Reduces thrust",
+      "Closes engine bleed valves"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the maximum positive differential pressure allowed?",
+    "options": [
+      "Approximately 8.6 psi",
+      "10.2 psi",
+      "6.9 psi",
+      "4.0 psi"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which flight deck indicator shows cabin rate of climb or descent?",
+    "options": [
+      "CABIN PRESS indicator on the overhead panel",
+      "ECAM fuel page",
+      "Standby horizon",
+      "RMP"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens if both automatic pressurization controllers fail?",
+    "options": [
+      "Manual control can be selected using the MAN V/S CTL",
+      "Cabin immediately depressurizes",
+      "No backup is available",
+      "The packs shut down"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How does the system protect against negative differential pressure?",
+    "options": [
+      "Safety valves open automatically",
+      "The outflow valve is fully closed",
+      "The packs stop",
+      "Bleed air valves close"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where is the manual pressurization control located?",
+    "options": [
+      "On the overhead pressurization panel",
+      "On the pedestal",
+      "On the ECAM control panel",
+      "There is no manual control"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the role of the CPCs (Cabin Pressure Controllers)?",
+    "options": [
+      "Control the outflow valve to maintain the selected cabin altitude and rate",
+      "Provide bleed air control",
+      "Measure fuel temperature",
+      "Manage autopilot modes"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What mode is selected on the cabin pressurization panel for landing with a performance-based descent?",
+    "options": [
+      "LDG ELEV AUTO",
+      "LDG ELEV MAN",
+      "AUTO FLT",
+      "SYS RESET"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How is the cabin altitude displayed to the pilots?",
+    "options": [
+      "On the ECAM pressurization page and standby instruments",
+      "Only on the PFD",
+      "On the RMP",
+      "It is not displayed"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What triggers the automatic switching from pressurization controller 1 to 2?",
+    "options": [
+      "Each landing or a system fault",
+      "When the aircraft climbs above 10,000 ft",
+      "Every flight hour",
+      "There is no automatic switching"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens when the ditching button is pressed?",
+    "options": [
+      "All valves below the waterline close",
+      "The aircraft automatically depressurizes",
+      "The slides deploy",
+      "Hydraulic systems shut down"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many static ports are on each side of the A320 fuselage?",
+    "options": [
+      "Two on each side",
+      "One on each side",
+      "Three on each side",
+      "None"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which component provides standby attitude information?",
+    "options": [
+      "ISIS (Integrated Standby Instrument System)",
+      "ELAC",
+      "FQMS",
+      "FWS"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the source of power for the standby horizon in case of total electrical failure?",
+    "options": [
+      "Aircraft batteries via the DC ESS bus",
+      "RAT only",
+      "It has an internal battery",
+      "It is not powered"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which system provides overspeed and stall warnings?",
+    "options": [
+      "Flight Warning Computer (FWC)",
+      "ELAC",
+      "Hydraulic PTU",
+      "FQMS"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the GPWS?",
+    "options": [
+      "Provides terrain awareness and caution alerts",
+      "Controls landing gear",
+      "Measures fuel quantity",
+      "Supplies bleed air"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where is the weather radar display presented?",
+    "options": [
+      "On the ND (navigation display)",
+      "On the overhead panel",
+      "On the PFD",
+      "On the brake panel"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which cockpit panel controls exterior lighting?",
+    "options": [
+      "Overhead panel",
+      "Pedestal",
+      "FCU",
+      "ECAM"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What are the typical cabin lighting modes?",
+    "options": [
+      "Dome, storm, and integral",
+      "Alpha, bravo, and charlie",
+      "Night and day only",
+      "Red and green"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which system monitors and reports system failures to the crew?",
+    "options": [
+      "ECAM (Electronic Centralized Aircraft Monitoring)",
+      "PTU",
+      "FQMS",
+      "ELS"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What information does the ECAM engine page display?",
+    "options": [
+      "N1, N2, EGT, fuel flow, and oil parameters",
+      "Cabin altitude only",
+      "APU voltage",
+      "IRS alignment status"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What controls the rudder and some spoilers?",
+    "options": [
+      "SEC (Spoiler Elevator Computers)",
+      "ELAC",
+      "FAC",
+      "BSCU"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the purpose of the FAC (Flight Augmentation Computer)?",
+    "options": [
+      "Provides yaw control, rudder trim, and flight envelope computations",
+      "Controls the elevators",
+      "Provides fuel management",
+      "Manages cabin pressure"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many independent elevator servo control channels are there?",
+    "options": [
+      "Two (one per elevator)",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which pump powers the cargo door operation?",
+    "options": [
+      "Hand pump connected to the yellow hydraulic system",
+      "Blue electric pump",
+      "Green engine-driven pump",
+      "There is no separate pump"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What component commands the thrust reversers?",
+    "options": [
+      "FADEC and thrust lever logic",
+      "Hydraulic PTU",
+      "Flight warning computer",
+      "ECAM"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many channels does each FADEC have?",
+    "options": [
+      "Two (active and standby)",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What system manages engine start sequence automatically?",
+    "options": [
+      "FADEC",
+      "ECAM",
+      "ELAC",
+      "Hydraulic system"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which device provides automatic switching between engine-driven generator and APU generator?",
+    "options": [
+      "Generator line contactors",
+      "Bus tie relays",
+      "Transformer rectifier units",
+      "Fuel control units"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the primary function of the BSCU (Brake and Steering Control Unit)?",
+    "options": [
+      "Manages braking and steering commands",
+      "Controls spoiler deployment",
+      "Controls engine thrust",
+      "Monitors fuel temperature"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens to the rudder travel when speed increases?",
+    "options": [
+      "It reduces to prevent excessive structural loads",
+      "It increases",
+      "It stays the same",
+      "It is completely inhibited"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which panel contains the engine fire handles?",
+    "options": [
+      "Overhead glareshield panel",
+      "Pedestal",
+      "Side console",
+      "Circuit breaker panel"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What controls the passenger oxygen masks deployment?",
+    "options": [
+      "The automatic drop at cabin altitude above 14,000 ft",
+      "Manual switch by cabin crew",
+      "ECAM warns only",
+      "There is no automatic deployment"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What does the PACK FAULT light indicate?",
+    "options": [
+      "Pack flow control valve closure due to overheat or failure",
+      "Pack running normally",
+      "Bleed air unavailable",
+      "No electrical supply"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where is the hot air valve located?",
+    "options": [
+      "On the air conditioning system to mix hot trim air",
+      "On the hydraulic system",
+      "In the fuel tanks",
+      "On the wing root"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the avionics ventilation system?",
+    "options": [
+      "Provides cooling for avionics bay components",
+      "Heats the cabin",
+      "Controls hydraulic temperature",
+      "Cools engine oil"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens when the avionics ventilation duct overheats on ground?",
+    "options": [
+      "The blower fan stops and ventilation reconfigures",
+      "Nothing; it is monitored only",
+      "Cabin pressure increases",
+      "The hydraulic system shuts down"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which window is equipped with a sliding panel for evacuation?",
+    "options": [
+      "Left side window",
+      "Front windshield",
+      "Right side window",
+      "Rear cockpit window"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the ground spoiler system during landing?",
+    "options": [
+      "Dumps lift to improve braking effectiveness",
+      "Provides directional control",
+      "Improves climb performance",
+      "Heats wing leading edges"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the RAT (Ram Air Turbine) used for?",
+    "options": [
+      "Provides emergency hydraulic and electrical power",
+      "Measures airspeed",
+      "Ventilates the cabin",
+      "Pumps fuel"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where are the static inverter(s) located?",
+    "options": [
+      "In the avionics bay providing AC power from DC batteries",
+      "In the engine nacelles",
+      "Under each wing",
+      "In the cabin ceiling"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What type of fire bottles are used for the engines?",
+    "options": [
+      "Halon bottles",
+      "Water bottles",
+      "Foam bottles",
+      "Dry powder"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What ensures cabin windows remain free from fogging?",
+    "options": [
+      "Window heat and conditioning system",
+      "Wing anti-ice",
+      "Fuel recirculation",
+      "Hydraulic cooling"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which item is not controlled by the overhead cabin pressure panel?",
+    "options": [
+      "Flap setting",
+      "Landing elevation",
+      "Mode selection",
+      "Cabin vertical speed"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the yaw damper?",
+    "options": [
+      "Provides Dutch-roll damping",
+      "Controls roll",
+      "Adjusts autopilot modes",
+      "Limits load factors"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many yaw dampers are on the A320?",
+    "options": [
+      "Two, integrated in the FACs",
+      "One",
+      "Three",
+      "None"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the purpose of the ISIS?",
+    "options": [
+      "Provides standby attitude, airspeed, and altitude",
+      "Controls fuel crossfeed",
+      "Manages hydraulic pressure",
+      "Detects fire"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where can the crew manually extend the flaps if normal control is lost?",
+    "options": [
+      "There is no manual flap extension on the A320",
+      "By using the manual crank",
+      "Through the PTU",
+      "By pulling a lever on the overhead panel"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which law provides load factor demand in pitch and roll?",
+    "options": [
+      "Normal law",
+      "Alternate law",
+      "Direct law",
+      "Mechanical law"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What does the GND SPLRS ARMED light indicate?",
+    "options": [
+      "Ground spoilers armed and will deploy upon landing",
+      "Ground spoilers failed",
+      "Spoilers retracted",
+      "Autobrakes off"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What component monitors flight envelope protections?",
+    "options": [
+      "Flight control computers",
+      "Hydraulic PTU",
+      "Fuel monitoring system",
+      "Brake control unit"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which type of brake is used on the A320?",
+    "options": [
+      "Carbon brakes",
+      "Steel disc brakes",
+      "Drum brakes",
+      "Hydrodynamic brakes"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What powers the trim air valves in the cabin?",
+    "options": [
+      "Electric actuators",
+      "Hydraulic pressure",
+      "Pneumatic actuators",
+      "Manual levers"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where is the water and waste system serviced?",
+    "options": [
+      "External service panels on the fuselage",
+      "Inside the cockpit",
+      "Under the wings",
+      "Under the nose gear"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the main function of the GPWS Mode 4?",
+    "options": [
+      "Provides unsafe terrain clearance warning during configuration and landing",
+      "Alerts of windshear",
+      "Detects TCAS intruders",
+      "Controls autothrust"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which component provides data for the stall warning system?",
+    "options": [
+      "Angle-of-attack sensors",
+      "Hydraulic pressure sensors",
+      "Pitot-static system only",
+      "ILS receivers"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How are the cabin doors normally opened?",
+    "options": [
+      "Manually with mechanical assist",
+      "Hydraulically",
+      "Pneumatically",
+      "Electrically"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What prevents reverse thrust deployment in flight?",
+    "options": [
+      "Lockout mechanisms and FADEC logic",
+      "Hydraulic pressure alone",
+      "Manual safety pins",
+      "No restrictions"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which system controls engine start sequence and monitors engine parameters?",
+    "options": [
+      "Electronic Control Box (ECB) or FADEC",
+      "ELAC",
+      "SEC",
+      "FCU"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the NWS disconnect button on the nose gear?",
+    "options": [
+      "Allows towing without damaging steering system",
+      "Activates nose wheel steering",
+      "Engages parking brake",
+      "Opens cargo doors"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How is the fuselage drain system operated?",
+    "options": [
+      "Automatically drains water from the lower fuselage",
+      "Manually drained by ground crew only",
+      "Pumped out via hydraulic pressure",
+      "It is not drained"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many flight warning computers (FWC) does the A320 have?",
+    "options": [
+      "Two identical computers",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What provides emergency lighting in case of electrical failure?",
+    "options": [
+      "Battery-powered emergency lights",
+      "Cabin overhead lights",
+      "Fuel-powered generators",
+      "Engine-driven alternators"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which switch should be used to test the fire detection loops?",
+    "options": [
+      "Eng FIRE TEST on overhead panel",
+      "Hydraulic test switch",
+      "APU master switch",
+      "Fuel pump switch"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How is the APU fuel supply isolated during an APU fire?",
+    "options": [
+      "Closing the APU fuel shutoff valve and using the fire extinguisher",
+      "Turning off the batteries",
+      "Crossfeed valve closes",
+      "ELAC disconnect"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What does the ENG FAULT light on the start panel mean?",
+    "options": [
+      "A fault has been detected in the start valve or ignition system",
+      "Engine is running",
+      "Autothrust engaged",
+      "Hydraulic pump has failed"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which system supplies air to pressurize the potable water tank?",
+    "options": [
+      "Filtered bleed air",
+      "Hydraulic power",
+      "Electric pumps",
+      "Fuel vapors"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What does an amber SYS ON light on the oxygen panel indicate?",
+    "options": [
+      "The oxygen system is operating",
+      "System failure",
+      "Bottle empty",
+      "Masks not deployed"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the approximate output voltage of the A320 AC system?",
+    "options": [
+      "115/200 volts AC three-phase",
+      "28 volts DC",
+      "400 volts AC",
+      "50 volts AC"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which bus powers the ignition system during engine start?",
+    "options": [
+      "AC essential bus",
+      "DC bus 1",
+      "Battery bus",
+      "Hydraulic bus"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the primary purpose of the standby generator?",
+    "options": [
+      "Provides backup AC power when both IDGs fail",
+      "Powers hydraulic pumps",
+      "Starts the APU",
+      "Charges the batteries"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where are the batteries located?",
+    "options": [
+      "In the avionics bay",
+      "Under the cabin floor",
+      "In the tail section",
+      "In the cockpit ceiling"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the brake accumulator?",
+    "options": [
+      "Stores hydraulic pressure for parking brake use",
+      "Monitors brake temperature",
+      "Controls autobrakes",
+      "Manages hydraulic fluid quantity"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What happens when the ECAM system fails?",
+    "options": [
+      "The crew uses backup procedures and paper checklists",
+      "All systems become inoperative",
+      "The aircraft reverts to alternate law",
+      "The autopilot disconnects automatically"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is indicated by a flashing white light on the door annunciator panel?",
+    "options": [
+      "Door is unlocked but closed",
+      "Door is locked and closed",
+      "Door is open",
+      "Slide is disarmed"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which system manages weight and balance calculations?",
+    "options": [
+      "Flight management system via the load sheet",
+      "Hydraulic computers",
+      "Brake control unit",
+      "Pneumatic system"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where is bleed air tapped for anti-icing on the engines?",
+    "options": [
+      "2nd or 3rd stage of the high-pressure compressor",
+      "Fan section",
+      "Bypass duct",
+      "Combustion chamber"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the purpose of the APU air intake door?",
+    "options": [
+      "Opens to supply air for APU combustion",
+      "Closes to prevent engine fire",
+      "Directs bleed air into the cabin",
+      "None"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which pump provides fuel pressure for engine start when tank pumps fail?",
+    "options": [
+      "Engine-mounted high pressure pump",
+      "APU pump",
+      "Blue hydraulic pump",
+      "Manual pump"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is indicated if the ECAM FUEL page shows a trapped fuel message?",
+    "options": [
+      "Fuel has been transferred but remains trapped in a tank",
+      "Crossfeed valve is open",
+      "Fuel pumps are off",
+      "Hydraulic fluid low"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the purpose of the ventilation system’s skin heat exchanger?",
+    "options": [
+      "Cools equipment by transferring heat to the outside air",
+      "Heats cabin air",
+      "Warms hydraulic fluid",
+      "Controls wing anti-ice"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many static wicks are on each wingtip of the A320?",
+    "options": [
+      "Typically two or three",
+      "One",
+      "Four",
+      "None"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Where is the engine oil cooled?",
+    "options": [
+      "In the fuel-oil heat exchanger",
+      "In the hydraulic reservoir",
+      "In the wing leading edge",
+      "In the cabin"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which flight control surfaces are electrically actuated?",
+    "options": [
+      "None; all are hydraulically or mechanically actuated",
+      "All spoilers",
+      "Elevators",
+      "Ailerons"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the function of the FWS (Fault Warning System)?",
+    "options": [
+      "Alerts the crew of system malfunctions and provides appropriate procedures",
+      "Controls hydraulic pressure",
+      "Manages autopilot modes",
+      "Adjusts cabin lighting"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "When does the autopilot automatically disconnect?",
+    "options": [
+      "When both sidesticks are moved simultaneously",
+      "During normal climb",
+      "When flaps are extended",
+      "When autopilot is manually selected on"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the data source for the autothrust system?",
+    "options": [
+      "Thrust lever position, FMGC commands, and engine parameters",
+      "Cabin pressure",
+      "Hydraulic pressure",
+      "Fuel temperature"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "Which panel houses the GPWS test button?",
+    "options": [
+      "The GPWS panel on the center pedestal",
+      "Overhead hydraulic panel",
+      "Overhead fuel panel",
+      "ECAM panel"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What does the STBY NAV key on the RMP do?",
+    "options": [
+      "Allows tuning a standby VHF NAV frequency to be used by the ILS or VOR",
+      "Connects the HF radio",
+      "Switches to cabin interphone",
+      "Feeds the autopilot"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "How many static inverter units are provided to supply AC power from the DC network?",
+    "options": [
+      "One static inverter",
+      "Two static inverters",
+      "Four",
+      "None"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  },
+  {
+    "question": "What is the role of the MAU (Maintenance Access Unit)?",
+    "options": [
+      "Centralizes maintenance data and interfaces with systems",
+      "Controls autopilot functions",
+      "Monitors hydraulic leaks",
+      "Provides passenger entertainment"
+    ],
+    "answer": 0,
+    "category": "Sistemas"
+  }
+]
